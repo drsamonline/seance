@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="seance — Strongbox — sealed notes opened once: seal a note with a passphrase and it opens a single time. Offline, no accounts." width="100%">
+  <img src="assets/readme/card.svg" alt="seance: Strongbox - sealed notes opened once: seal a note with a passphrase and it opens a single time. Offline, no accounts." width="100%">
 </p>
 <!-- visual:end -->
 
